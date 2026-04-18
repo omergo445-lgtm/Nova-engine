@@ -1,0 +1,7 @@
+{
+  "appId": "com.nova.engine",
+  "appName": "Nova Engine Game",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
+
